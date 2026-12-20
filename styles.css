@@ -2,7 +2,7 @@
 
 :root {
     --primary-color: #4b3c32;
-    --secondary-color: #308394;
+    --secondary-color: #389db1;
 }
 
 /* animations */
@@ -85,7 +85,7 @@ nav {
 }
 
 .nav-links ul li a {
-    color: black;
+    color: var(--primary-color);
     text-decoration: none;
     font-size: 16px;
     line-height: 1.2;
@@ -161,13 +161,13 @@ nav {
 }
 
 .back-to-top:hover {
-    color: var(--primary-color);
+    color: var(--secondary-color);
 }
 
 
 /* HERO */
 .hero-container {
-    color: black;
+    color: var(--primary-color);
     position: relative;
 }
 
@@ -234,7 +234,6 @@ nav {
     display: inline-block;
     margin-top: 35px;
     color: var(--primary-color);
-    padding: 10px 30px;
     transition: 0.7s all ease;
     font-size: 20px;
     font-weight: 800;
@@ -379,7 +378,7 @@ nav {
     display: flex;
     flex-flow: column nowrap;
     align-items: center;
-    color: black;
+    color: var(--primary-color);
     transition: all 0.4s ease;
     overflow: hidden;
     margin-bottom: 15%;
@@ -397,19 +396,17 @@ nav {
 
 .secondary-btn {
     display: inline-block;
-    border: 3px solid white;
-    color: white;
+    color: var(--secondary-color);
     transition: 1s all ease;
-    border-radius: 10px;
     font-size: 2rem;
     margin-bottom: 5%;
-    padding: 10px 30px;
+    font-weight: 800;
+    letter-spacing: 7px;
 }
 
 .secondary-btn:hover {
     margin-top: 7%;
-    background-color: white;
-    color: black;
+    color: var(--primary-color);
     transform: scale(1.15);
 }
 
