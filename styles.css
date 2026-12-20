@@ -1,7 +1,8 @@
 /* ROOT */
 
 :root {
-    --primary-color: #456fad;
+    --primary-color: #4b3c32;
+    --secondary-color: #308394;
 }
 
 /* animations */
@@ -166,9 +167,35 @@ nav {
 
 /* HERO */
 .hero-container {
-    background-color: white;
     color: black;
+    position: relative;
 }
+
+.hero-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: url('images/window-shadow.png');
+  background-size: cover;
+  background-position: center;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 20%,
+    black 80%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    black 20%,
+    black 80%,
+    transparent 100%
+  );
+}
+
+
 
 .hero-content {
     width: 90%;
@@ -206,18 +233,18 @@ nav {
 .hero-btn {
     display: inline-block;
     margin-top: 35px;
-    border: 3px solid black;
-    border-radius: 10px;
-    color: black;
+    color: var(--primary-color);
     padding: 10px 30px;
     transition: 0.7s all ease;
     font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 7px;
 }
 
 .hero-btn:hover {
-    background-color: black;
-    color: white;
     transform: scale(1.15);
+    color: var(--secondary-color);
+
 }
 
 .three-words {
